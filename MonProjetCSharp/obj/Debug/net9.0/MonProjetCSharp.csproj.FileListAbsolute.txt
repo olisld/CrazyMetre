@@ -1,0 +1,14 @@
+C:\Workflow\MonProjetCSharp\bin\Debug\net9.0\MonProjetCSharp.exe
+C:\Workflow\MonProjetCSharp\bin\Debug\net9.0\MonProjetCSharp.deps.json
+C:\Workflow\MonProjetCSharp\bin\Debug\net9.0\MonProjetCSharp.runtimeconfig.json
+C:\Workflow\MonProjetCSharp\bin\Debug\net9.0\MonProjetCSharp.dll
+C:\Workflow\MonProjetCSharp\bin\Debug\net9.0\MonProjetCSharp.pdb
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.AssemblyInfoInputs.cache
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.AssemblyInfo.cs
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.csproj.CoreCompileInputs.cache
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.dll
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\refint\MonProjetCSharp.dll
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.pdb
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\MonProjetCSharp.genruntimeconfig.cache
+C:\Workflow\MonProjetCSharp\obj\Debug\net9.0\ref\MonProjetCSharp.dll

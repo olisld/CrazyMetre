@@ -1,0 +1,14 @@
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.AssemblyInfoInputs.cache
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.AssemblyInfo.cs
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.csproj.CoreCompileInputs.cache
+C:\Workflow\Cours C sharp\Entrainement\bin\Debug\net9.0\Entrainement.exe
+C:\Workflow\Cours C sharp\Entrainement\bin\Debug\net9.0\Entrainement.deps.json
+C:\Workflow\Cours C sharp\Entrainement\bin\Debug\net9.0\Entrainement.runtimeconfig.json
+C:\Workflow\Cours C sharp\Entrainement\bin\Debug\net9.0\Entrainement.dll
+C:\Workflow\Cours C sharp\Entrainement\bin\Debug\net9.0\Entrainement.pdb
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.dll
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\refint\Entrainement.dll
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.pdb
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\Entrainement.genruntimeconfig.cache
+C:\Workflow\Cours C sharp\Entrainement\obj\Debug\net9.0\ref\Entrainement.dll

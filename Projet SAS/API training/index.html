@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Section Meteo -->
+
+    <section>
+       <div>
+            <div>
+                <h2>Maintenant Parlons de météo</h2>
+                </br>
+            </div>
+    
+            <h3>De quelle ville voulez vous voir la Météo?</h3>
+        </div>
+        <form action="" method="GET" id="FormMeteo">
+            <input type="text" name="Ville" id="Ville">
+            <input type="submit" placeholder="rechercher">
+        </form>
+        <div id="MeteoVille">
+            <h1>Météo de la ville de <span id="NomVille"></span> :</h1>
+            <table>
+                <tr>
+                    <th>
+                        Heure
+                    </th>
+                    <th>
+                        Température
+                    </th>
+                    <th>
+                        Ressentie
+                    </th>        
+                </tr>
+                <tbody id="CorpsTable">
+
+                </tbody>
+            </table>
+
+        </div>  
+    </section>
+
+<!-- Section Film -->
+
+    <section>
+        <h2>Maintenant parlons de film</h2>
+        <div>
+            <h3>De quel film voulez vous avoir  les inforamtions?</h3>
+        </br>
+        </div>
+        <form action="" method="get" id="FormFilm">
+            <input type="text" id="film">
+            <input type="submit" placeholder="Rechercher">
+        </form>
+        <div id="FilmInfo">
+            <h3>Voici les informations du film <span id="FilmChoisi"></span></h3>
+            <table>
+                <tr>
+                    <th>
+                        Titre
+                    </th>
+                    <th>
+                        Date de Sortie
+                    </th>
+                    <th>
+                        Resume
+                    </th>        
+                </tr>
+                <tbody id="CorpsTableFilm">
+
+                </tbody>                
+            </table>
+        </div>
+        
+    </section>
+<!-- Script -->
+    <script src="script.js"></script>
+    <script src="scriptFilm.js"></script>
+
+</body>
+</html>
